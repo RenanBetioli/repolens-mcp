@@ -1,0 +1,20 @@
+[
+  {"id":"q01","question":"Where is requested stock rejected when free inventory is insufficient?","path":"inventory.py","symbol":"reserve_stock","line":11},
+  {"id":"q02","question":"Which function returns cancelled reservations without a negative count?","path":"inventory.py","symbol":"release_stock","line":18},
+  {"id":"q03","question":"Where is stock compared with the replenishment threshold?","path":"inventory.py","symbol":"reorder_needed","line":23},
+  {"id":"q04","question":"Warehouse.reserve","path":"inventory.py","symbol":"Warehouse.reserve","line":34},
+  {"id":"q05","question":"Where is the coupon percentage capped at fifty percent?","path":"pricing.py","symbol":"apply_coupon","line":11},
+  {"id":"q06","question":"Which calculation converts tax basis points to integer cents?","path":"pricing.py","symbol":"sales_tax","line":18},
+  {"id":"q07","question":"Which refund calculation excludes shipping paid?","path":"pricing.py","symbol":"refund_total","line":28},
+  {"id":"q08","question":"Where is a ten percent discount offered for twelve units?","path":"pricing.py","symbol":"volume_discount","line":33},
+  {"id":"q09","question":"Where are heavy parcels routed to the freight carrier?","path":"shipping.py","symbol":"choose_carrier","line":11},
+  {"id":"q10","question":"Which routine removes spaces and uppercases a postcode?","path":"shipping.py","symbol":"normalize_postcode","line":16},
+  {"id":"q11","question":"Where is next day dispatch selected after sixteen?","path":"shipping.py","symbol":"dispatch_window","line":21},
+  {"id":"q12","question":"Where does Manifest append a normalized destination label?","path":"shipping.py","symbol":"Manifest.add_label","line":37},
+  {"id":"q13","question":"Where is a charge rejected if the stored balance has insufficient funds?","path":"payments.py","symbol":"charge_balance","line":6},
+  {"id":"q14","question":"Where does PaymentLedger reject duplicate payment attempts?","path":"payments.py","symbol":"PaymentLedger.record_payment","line":32},
+  {"id":"q15","question":"Which checkout prices a basket with a coupon and debits balance?","path":"orders.py","symbol":"checkout","line":10},
+  {"id":"q16","question":"Where does cancelled status take precedence over dispatched and paid?","path":"orders.py","symbol":"order_status","line":31},
+  {"id":"q17","question":"Where is postage expense computed?","path":"shipping.py","symbol":"quote_delivery","line":6,"note":"Deliberate vocabulary gap: postage versus delivery."},
+  {"id":"q18","question":"Where is merchandise scarcity handled?","path":"inventory.py","symbol":"reserve_stock","line":11,"note":"Deliberate vocabulary gap to expose lexical retrieval limits."}
+]

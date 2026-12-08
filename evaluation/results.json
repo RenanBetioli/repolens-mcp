@@ -1,0 +1,1807 @@
+{
+  "schema_version": 1,
+  "dataset": "parcel_orchard_synthetic",
+  "question_count": 18,
+  "k": 5,
+  "relevance": "same path and contains hand-authored anchor line",
+  "indexed": {
+    "files": 6,
+    "symbols": 38,
+    "syntax_errors": 0
+  },
+  "source_sha256": {
+    "inventory.py": "a94ac9e5bbdd7ebf5628ae6991de94e3463d8beddbec63dfb30480bcf373c5b8",
+    "orders.py": "ced810b6cd1842a6f6891b7ccf2b38c8c8c718a4102304fe9fcd298e84dac558",
+    "payments.py": "0413bef146bc74ecf8a75d6c6e2e3129d029742a12f543cf6dc647284e4009e5",
+    "pricing.py": "073d51a934b48c3a63e51a436b2344c433b71369e200f8085ff2f54cca568455",
+    "reports.py": "54f7165f7b83b7487b3a7988424bfd549b9aee06e4713eef47e9ea3dd9fa944f",
+    "shipping.py": "c4bcb84b536ce27a5c76bb761a4393beca5f6af0133c1974c6744e49f1420ed4"
+  },
+  "questions_sha256": "b922efbb645e79c200c5561d5bdf8028a6b7161eb4b735681c6317c9403182c5",
+  "methods": {
+    "symbol_structural": {
+      "queries": 18,
+      "chunks": 38,
+      "hit_at_5": 0.888889,
+      "mrr_at_5": 0.888889,
+      "mean_context_chars_at_5": 735.06,
+      "failures": [
+        "q17",
+        "q18"
+      ],
+      "cases": [
+        {
+          "id": "q01",
+          "rank": 1,
+          "context_chars": 865,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 25.013405
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_inventory",
+              "start_line": 9,
+              "end_line": 11,
+              "score": 10.75765
+            },
+            {
+              "path": "orders.py",
+              "symbol": "place_order",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 8.132187
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 8.0761
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "available_units",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 7.430398
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "rank": 1,
+          "context_chars": 859,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "release_stock",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 19.806678
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 7.468775
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_coupons",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 7.300255
+            },
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 4.86148
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_refunds",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 4.097467
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "rank": 1,
+          "context_chars": 848,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "reorder_needed",
+              "start_line": 21,
+              "end_line": 23,
+              "score": 14.023572
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "release_stock",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 5.864762
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 4.839763
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_inventory",
+              "start_line": 9,
+              "end_line": 11,
+              "score": 3.541406
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 3.467673
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "rank": 1,
+          "context_chars": 1171,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "Warehouse.reserve",
+              "start_line": 32,
+              "end_line": 35,
+              "score": 8.082984
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "Warehouse",
+              "start_line": 26,
+              "end_line": 39,
+              "score": 7.769524
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 6.063026
+            },
+            {
+              "path": "orders.py",
+              "symbol": "place_order",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 3.206761
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "Warehouse.__init__",
+              "start_line": 29,
+              "end_line": 30,
+              "score": 2.5
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "rank": 1,
+          "context_chars": 719,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "apply_coupon",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 24.340152
+            },
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 8.55158
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "volume_discount",
+              "start_line": 31,
+              "end_line": 33,
+              "score": 7.793003
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_coupons",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 3.795855
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "rank": 1,
+          "context_chars": 149,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "sales_tax",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 24.969287
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "rank": 1,
+          "context_chars": 959,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "refund_total",
+              "start_line": 26,
+              "end_line": 28,
+              "score": 17.938359
+            },
+            {
+              "path": "payments.py",
+              "symbol": "refund_balance",
+              "start_line": 11,
+              "end_line": 15,
+              "score": 7.778274
+            },
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 5.400422
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "quote_delivery",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 0.3
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "choose_carrier",
+              "start_line": 9,
+              "end_line": 11,
+              "score": 0.3
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "rank": 1,
+          "context_chars": 892,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "volume_discount",
+              "start_line": 31,
+              "end_line": 33,
+              "score": 22.799431
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "available_units",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 5.406513
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "apply_coupon",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 4.802452
+            },
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 4.27579
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "refund_total",
+              "start_line": 26,
+              "end_line": 28,
+              "score": 3.790274
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "rank": 1,
+          "context_chars": 169,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "choose_carrier",
+              "start_line": 9,
+              "end_line": 11,
+              "score": 22.001867
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "rank": 1,
+          "context_chars": 703,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "normalize_postcode",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 12.735675
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest.add_label",
+              "start_line": 35,
+              "end_line": 38,
+              "score": 4.95354
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest",
+              "start_line": 29,
+              "end_line": 38,
+              "score": 4.609345
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "rank": 1,
+          "context_chars": 995,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "dispatch_window",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 23.352004
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest",
+              "start_line": 29,
+              "end_line": 38,
+              "score": 5.493851
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_delivery",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 3.513362
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "available_units",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 3.297789
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest.add_label",
+              "start_line": 35,
+              "end_line": 38,
+              "score": 3.007902
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "rank": 1,
+          "context_chars": 751,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest.add_label",
+              "start_line": 35,
+              "end_line": 38,
+              "score": 17.423802
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest",
+              "start_line": 29,
+              "end_line": 38,
+              "score": 17.068158
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "normalize_postcode",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 3.860149
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest.__init__",
+              "start_line": 32,
+              "end_line": 33,
+              "score": 2.5
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "rank": 1,
+          "context_chars": 1171,
+          "top5": [
+            {
+              "path": "payments.py",
+              "symbol": "charge_balance",
+              "start_line": 4,
+              "end_line": 8,
+              "score": 24.655744
+            },
+            {
+              "path": "payments.py",
+              "symbol": "refund_balance",
+              "start_line": 11,
+              "end_line": 15,
+              "score": 13.450929
+            },
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 8.750533
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 6.859341
+            },
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 2.7935
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "rank": 1,
+          "context_chars": 1132,
+          "top5": [
+            {
+              "path": "payments.py",
+              "symbol": "PaymentLedger",
+              "start_line": 23,
+              "end_line": 35,
+              "score": 21.325104
+            },
+            {
+              "path": "payments.py",
+              "symbol": "PaymentLedger.record_payment",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 14.946022
+            },
+            {
+              "path": "payments.py",
+              "symbol": "payment_idempotency",
+              "start_line": 18,
+              "end_line": 20,
+              "score": 10.162666
+            },
+            {
+              "path": "payments.py",
+              "symbol": "PaymentLedger.__init__",
+              "start_line": 26,
+              "end_line": 27,
+              "score": 5.0
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_refunds",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 3.297789
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "rank": 1,
+          "context_chars": 1002,
+          "top5": [
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 18.953861
+            },
+            {
+              "path": "payments.py",
+              "symbol": "charge_balance",
+              "start_line": 4,
+              "end_line": 8,
+              "score": 7.746394
+            },
+            {
+              "path": "payments.py",
+              "symbol": "refund_balance",
+              "start_line": 11,
+              "end_line": 15,
+              "score": 7.550096
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_coupons",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 7.067532
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "apply_coupon",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 6.974606
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "rank": 1,
+          "context_chars": 846,
+          "top5": [
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 31.188174
+            },
+            {
+              "path": "reports.py",
+              "symbol": "format_order_status",
+              "start_line": 24,
+              "end_line": 26,
+              "score": 8.480258
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "release_stock",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 4.911728
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "refund_total",
+              "start_line": 26,
+              "end_line": 28,
+              "score": 4.732988
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 3.734387
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "rank": null,
+          "context_chars": 0,
+          "top5": []
+        },
+        {
+          "id": "q18",
+          "rank": null,
+          "context_chars": 0,
+          "top5": []
+        }
+      ]
+    },
+    "symbol_lexical": {
+      "queries": 18,
+      "chunks": 38,
+      "hit_at_5": 0.888889,
+      "mrr_at_5": 0.888889,
+      "mean_context_chars_at_5": 720.06,
+      "failures": [
+        "q17",
+        "q18"
+      ],
+      "cases": [
+        {
+          "id": "q01",
+          "rank": 1,
+          "context_chars": 865,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 22.213405
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_inventory",
+              "start_line": 9,
+              "end_line": 11,
+              "score": 8.25765
+            },
+            {
+              "path": "orders.py",
+              "symbol": "place_order",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 8.132187
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 8.0761
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "available_units",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 7.130398
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "rank": 1,
+          "context_chars": 859,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "release_stock",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 19.806678
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 7.468775
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_coupons",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 7.300255
+            },
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 4.86148
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_refunds",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 4.097467
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "rank": 1,
+          "context_chars": 729,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "reorder_needed",
+              "start_line": 21,
+              "end_line": 23,
+              "score": 14.023572
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_inventory",
+              "start_line": 9,
+              "end_line": 11,
+              "score": 3.541406
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 3.467673
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "release_stock",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 3.364762
+            },
+            {
+              "path": "orders.py",
+              "symbol": "place_order",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 3.300794
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "rank": 1,
+          "context_chars": 1121,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "Warehouse",
+              "start_line": 26,
+              "end_line": 39,
+              "score": 5.269524
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 3.563026
+            },
+            {
+              "path": "orders.py",
+              "symbol": "place_order",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 3.206761
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "Warehouse.reserve",
+              "start_line": 32,
+              "end_line": 35,
+              "score": 3.082984
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "rank": 1,
+          "context_chars": 719,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "apply_coupon",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 21.840152
+            },
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 8.55158
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "volume_discount",
+              "start_line": 31,
+              "end_line": 33,
+              "score": 7.793003
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_coupons",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 3.795855
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "rank": 1,
+          "context_chars": 149,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "sales_tax",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 22.469287
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "rank": 1,
+          "context_chars": 616,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "refund_total",
+              "start_line": 26,
+              "end_line": 28,
+              "score": 15.438359
+            },
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 5.400422
+            },
+            {
+              "path": "payments.py",
+              "symbol": "refund_balance",
+              "start_line": 11,
+              "end_line": 15,
+              "score": 5.278274
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "rank": 1,
+          "context_chars": 940,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "volume_discount",
+              "start_line": 31,
+              "end_line": 33,
+              "score": 20.299431
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "apply_coupon",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 4.802452
+            },
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 4.27579
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "refund_total",
+              "start_line": 26,
+              "end_line": 28,
+              "score": 3.790274
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "Warehouse.reserve",
+              "start_line": 32,
+              "end_line": 35,
+              "score": 3.762479
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "rank": 1,
+          "context_chars": 169,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "choose_carrier",
+              "start_line": 9,
+              "end_line": 11,
+              "score": 19.501867
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "rank": 1,
+          "context_chars": 703,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "normalize_postcode",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 10.235675
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest.add_label",
+              "start_line": 35,
+              "end_line": 38,
+              "score": 4.95354
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest",
+              "start_line": 29,
+              "end_line": 38,
+              "score": 4.609345
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "rank": 1,
+          "context_chars": 995,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "dispatch_window",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 20.852004
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest",
+              "start_line": 29,
+              "end_line": 38,
+              "score": 5.493851
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_delivery",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 3.513362
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "available_units",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 3.297789
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest.add_label",
+              "start_line": 35,
+              "end_line": 38,
+              "score": 3.007902
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "rank": 1,
+          "context_chars": 703,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest",
+              "start_line": 29,
+              "end_line": 38,
+              "score": 14.568158
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "Manifest.add_label",
+              "start_line": 35,
+              "end_line": 38,
+              "score": 12.423802
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "normalize_postcode",
+              "start_line": 14,
+              "end_line": 16,
+              "score": 3.860149
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "rank": 1,
+          "context_chars": 1171,
+          "top5": [
+            {
+              "path": "payments.py",
+              "symbol": "charge_balance",
+              "start_line": 4,
+              "end_line": 8,
+              "score": 19.655744
+            },
+            {
+              "path": "payments.py",
+              "symbol": "refund_balance",
+              "start_line": 11,
+              "end_line": 15,
+              "score": 10.950929
+            },
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 8.750533
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 6.859341
+            },
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 2.7935
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "rank": 1,
+          "context_chars": 1374,
+          "top5": [
+            {
+              "path": "payments.py",
+              "symbol": "PaymentLedger",
+              "start_line": 23,
+              "end_line": 35,
+              "score": 16.325104
+            },
+            {
+              "path": "payments.py",
+              "symbol": "PaymentLedger.record_payment",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 9.946022
+            },
+            {
+              "path": "payments.py",
+              "symbol": "payment_idempotency",
+              "start_line": 18,
+              "end_line": 20,
+              "score": 7.662666
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_refunds",
+              "start_line": 4,
+              "end_line": 6,
+              "score": 3.297789
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "reserve_stock",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 2.959107
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "rank": 1,
+          "context_chars": 1002,
+          "top5": [
+            {
+              "path": "orders.py",
+              "symbol": "checkout",
+              "start_line": 8,
+              "end_line": 11,
+              "score": 16.453861
+            },
+            {
+              "path": "reports.py",
+              "symbol": "summarize_coupons",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 7.067532
+            },
+            {
+              "path": "payments.py",
+              "symbol": "charge_balance",
+              "start_line": 4,
+              "end_line": 8,
+              "score": 5.246394
+            },
+            {
+              "path": "payments.py",
+              "symbol": "refund_balance",
+              "start_line": 11,
+              "end_line": 15,
+              "score": 5.050096
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "apply_coupon",
+              "start_line": 9,
+              "end_line": 13,
+              "score": 4.474606
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "rank": 1,
+          "context_chars": 846,
+          "top5": [
+            {
+              "path": "orders.py",
+              "symbol": "order_status",
+              "start_line": 29,
+              "end_line": 35,
+              "score": 28.688174
+            },
+            {
+              "path": "reports.py",
+              "symbol": "format_order_status",
+              "start_line": 24,
+              "end_line": 26,
+              "score": 5.980258
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "release_stock",
+              "start_line": 16,
+              "end_line": 18,
+              "score": 4.911728
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "refund_total",
+              "start_line": 26,
+              "end_line": 28,
+              "score": 4.732988
+            },
+            {
+              "path": "orders.py",
+              "symbol": "cancel_order",
+              "start_line": 19,
+              "end_line": 21,
+              "score": 3.734387
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "rank": null,
+          "context_chars": 0,
+          "top5": []
+        },
+        {
+          "id": "q18",
+          "rank": null,
+          "context_chars": 0,
+          "top5": []
+        }
+      ]
+    },
+    "fixed_16_lexical": {
+      "queries": 18,
+      "chunks": 17,
+      "hit_at_5": 0.833333,
+      "mrr_at_5": 0.763889,
+      "mean_context_chars_at_5": 1613.94,
+      "failures": [
+        "q04",
+        "q17",
+        "q18"
+      ],
+      "cases": [
+        {
+          "id": "q01",
+          "rank": 1,
+          "context_chars": 2699,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 19.911198
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 8.449624
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 5.761719
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 5.605394
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 3.406688
+            }
+          ]
+        },
+        {
+          "id": "q02",
+          "rank": 1,
+          "context_chars": 2226,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 14.161841
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 8.74786
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 26,
+              "score": 5.591581
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 4.783504
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 3.431296
+            }
+          ]
+        },
+        {
+          "id": "q03",
+          "rank": 1,
+          "context_chars": 2601,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 11.102394
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.826795
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 2.579744
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.514095
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.453684
+            }
+          ]
+        },
+        {
+          "id": "q04",
+          "rank": null,
+          "context_chars": 1616,
+          "top5": [
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 6.010648
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 3.00786
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.941464
+            }
+          ]
+        },
+        {
+          "id": "q05",
+          "rank": 1,
+          "context_chars": 1917,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 17.420572
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 6.235538
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 5.476128
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 26,
+              "score": 2.945037
+            }
+          ]
+        },
+        {
+          "id": "q06",
+          "rank": 2,
+          "context_chars": 1034,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 14.036899
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 12.142489
+            }
+          ]
+        },
+        {
+          "id": "q07",
+          "rank": 1,
+          "context_chars": 2151,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 9.819751
+            },
+            {
+              "path": "payments.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 3.917421
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 35,
+              "score": 3.876961
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 3.181976
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.391752
+            }
+          ]
+        },
+        {
+          "id": "q08",
+          "rank": 4,
+          "context_chars": 1993,
+          "top5": [
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 14.640024
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 3.607246
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.941464
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 33,
+              "score": 2.807376
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 39,
+              "score": 2.718089
+            }
+          ]
+        },
+        {
+          "id": "q09",
+          "rank": 1,
+          "context_chars": 564,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 14.844542
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "rank": 1,
+          "context_chars": 808,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 7.220278
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 38,
+              "score": 4.58016
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "rank": 1,
+          "context_chars": 1705,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 16.903059
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 38,
+              "score": 2.945037
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.775939
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.391752
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "rank": 1,
+          "context_chars": 1200,
+          "top5": [
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 38,
+              "score": 13.011256
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 3.417477
+            },
+            {
+              "path": "shipping.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.677709
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "rank": 1,
+          "context_chars": 1802,
+          "top5": [
+            {
+              "path": "payments.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 17.760971
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 7.575909
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 5.504801
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 35,
+              "score": 1.946912
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 33,
+              "score": 1.821651
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "rank": 1,
+          "context_chars": 2542,
+          "top5": [
+            {
+              "path": "payments.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 17.120021
+            },
+            {
+              "path": "payments.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 5.539976
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.677709
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 2.593171
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 2.473239
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "rank": 1,
+          "context_chars": 2416,
+          "top5": [
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 12.670707
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 5.594132
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 26,
+              "score": 5.591581
+            },
+            {
+              "path": "payments.py",
+              "symbol": "",
+              "start_line": 1,
+              "end_line": 16,
+              "score": 4.787731
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 2.690092
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "rank": 1,
+          "context_chars": 1777,
+          "top5": [
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 21.049896
+            },
+            {
+              "path": "orders.py",
+              "symbol": "",
+              "start_line": 33,
+              "end_line": 35,
+              "score": 8.345038
+            },
+            {
+              "path": "reports.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 26,
+              "score": 4.58016
+            },
+            {
+              "path": "inventory.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 3.209345
+            },
+            {
+              "path": "pricing.py",
+              "symbol": "",
+              "start_line": 17,
+              "end_line": 32,
+              "score": 2.99648
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "rank": null,
+          "context_chars": 0,
+          "top5": []
+        },
+        {
+          "id": "q18",
+          "rank": null,
+          "context_chars": 0,
+          "top5": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RepoLens MCP — code context you can inspect</title><style>
+:root{--paper:#f4f1e9;--ink:#18312e;--muted:#4f615c;--accent:#226747;--rule:#b5c2b7}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}.diagram-container{width:100%;overflow-x:auto}svg{width:100%;min-width:1280px;display:block}.name{font:600 16px Arial,sans-serif;fill:#18312e}.detail{font:12px monospace;fill:#4f615c}.eyebrow{font:12px monospace;letter-spacing:2px;fill:#4f615c}.rule{stroke:#b5c2b7;stroke-width:1}.node{fill:#fbf9f3;stroke:#789084;stroke-width:1}.path{stroke:#789084;stroke-width:1.2;fill:none;marker-end:url(#repolens-overview-arrow)}@media print{.diagram-container{overflow-x:visible}svg{min-width:0}}
+</style></head><body><main><div class="diagram-container"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="repolens-overview-title repolens-overview-desc"><title id="repolens-overview-title">RepoLens MCP</title><desc id="repolens-overview-desc">Local Python code becomes bounded, cited context through filesystem policy, AST indexing, SQLite persistence and lexical retrieval over MCP.</desc><defs><marker id="repolens-overview-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="#789084" stroke-width="1.2"/></marker></defs>
+<rect width="1280" height="720" fill="#f4f1e9"/>
+<text x="64" y="76" class="eyebrow">ENGINEERING TOOLS / LOCAL CODE CONTEXT</text>
+<line x1="64" y1="100" x2="1216" y2="100" class="rule"/>
+<text x="64" y="176" font-family="Georgia,serif" font-size="40" fill="#18312e">RepoLens MCP</text>
+<text x="64" y="224" class="name" font-weight="400">Give a coding assistant a map, not a repository dump.</text>
+<text x="64" y="272" class="detail">Python symbols. Verifiable citations. Read-only MCP tools.</text>
+<rect x="64" y="312" width="1152" height="232" rx="8" fill="none" stroke="#b5c2b7" stroke-dasharray="5 5"/>
+<rect x="80" y="302" width="260" height="24" fill="#f4f1e9"/><text x="88" y="320" class="detail">LOCAL SEARCH PATH / V1</text>
+<!-- Primary search path; arrows precede nodes. -->
+<path class="path" d="M 240 416 H 264"/><path class="path" d="M 432 416 H 456"/><path class="path" d="M 624 416 H 648"/><path class="path" d="M 816 416 H 840"/><path class="path" d="M 1008 416 H 1032"/>
+<rect x="88" y="372" width="152" height="88" rx="6" class="node"/><text x="104" y="404" class="name">Selected root</text><text x="104" y="432" class="detail">UTF-8 .py files</text>
+<rect x="264" y="372" width="168" height="88" rx="6" class="node"/><text x="280" y="404" class="name">Access policy</text><text x="280" y="432" class="detail">bounded reads</text>
+<rect x="456" y="372" width="168" height="88" rx="6" class="node"/><text x="472" y="404" class="name">AST index</text><text x="472" y="432" class="detail">symbols + lines</text>
+<rect x="648" y="372" width="168" height="88" rx="6" fill="#e6eae1" stroke="#789084"/><text x="664" y="404" class="name">SQLite snapshot</text><text x="664" y="432" class="detail">private state</text>
+<rect x="840" y="372" width="168" height="88" rx="6" fill="#e2ebdd" stroke="#226747" stroke-width="1.2"/><text x="856" y="404" class="name">Cited retrieval</text><text x="856" y="432" class="detail">lexical + symbol</text>
+<rect x="1032" y="372" width="160" height="88" rx="6" class="node"/><text x="1048" y="404" class="name">CLI / MCP</text><text x="1048" y="432" class="detail">stdio tools</text>
+<text x="88" y="512" class="detail">Current policy and content digest are checked before returning indexed source.</text>
+<text x="64" y="596" font-family="Georgia,serif" font-style="italic" font-size="28" fill="#226747">Find the function. Inspect the evidence.</text>
+<line x1="64" y1="640" x2="1216" y2="640" class="rule"/>
+<text x="64" y="676" class="detail">No target-code execution · No model required · No network listener</text>
+<text x="1216" y="676" text-anchor="end" class="detail">RENAN BETIOLI / 2026</text>
+</svg></div></main></body></html>
